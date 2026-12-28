@@ -1,23 +1,17 @@
-// 1. Kushughulikia fomu ya mawasiliano
-const contactForm = document.querySelector('.contact-form');
+const form = document.querySelector('.contact-form');
+const button = form?.querySelector('button[type="submit"]');
 
-if (contactForm) {
-    contactForm.addEventListener('submit', async function(event) {
-        event.preventDefault();
-        const submitButton = contactForm.querySelector('button[type="submit"]');
-        const originalText = submitButton.textContent;
-        submitButton.disabled = true;
-        submitButton.textContent = 'Inatuma...';
-        // Tuma POST ya kawaida kwa FormSubmit. JavaScript fetch huweza kupata 405/CORS.
-        // Usionyeshe mafanikio hapa; FormSubmit itashughulikia POST na redirect.
-        contactForm.submit();
-    });
-}
+form?.addEventListener('submit', () => {
+    button.disabled = true;
+    button.textContent = 'Inatuma...';
+});
 
-// 2. Kuweka mwaka wa sasa kiotomatiki kwenye Footer
-const footerText = document.querySelector('.footer p');
-const currentYear = new Date().getFullYear();
+// Rudisha kitufe mtumiaji akirudi nyuma kwenye ukurasa
+window.addEventListener('pageshow', () => {
+    if (!button) return;
+    button.disabled = false;
+    button.textContent = 'Tuma Ujumbe';
+});
 
-if (footerText) {
-    footerText.innerHTML = `&copy; ${currentYear} Jina Lako. Haki zote zimehifadhiwa.`;
-}
+const footer = document.querySelector('.footer p');
+if (footer) footer.textContent = `© ${new Date().getFullYear()} ROBEMA MFUMO. Haki zote zimehifadhiwa.`;

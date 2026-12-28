@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ROBEMA PORTFOLIO</title>
+    <meta name="description" content="Portfolio ya ROBEMA MFUMO - Mifumo ya shule, maduka na biashara">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -17,6 +20,7 @@
         <nav class="nav-links">
             <a href="#home">NYUMBANI</a>
             <a href="#about">KUHUSU</a>
+            <a href="#services">MIFUMO</a>
             <a href="#skills">UJUZI</a>
             <a href="#projects">MRADI</a>
             <a href="#contact">MAWASILIANO</a>
@@ -27,11 +31,8 @@
         <div class="hero-text">
             <h1>
                 <span>ROBEMA MFUMO</span></h1>
-            <h2>FRONTEND WEB DEVELOPER</h2>
-            <p>
-                Ninapenda kutengeneza tovuti safi, nyepesi, na zinazofanya kazi vizuri 
-                kwenye simu na kompyuta kwa kutumia HTML, CSS, na JavaScript.
-            </p>
+            <h2>MTENGENEZAJI NA MUUZAJI WA MIFUMO</h2>
+            <p>Natengeneza na kuuza mifumo ya shule, maduka na biashara inayopunguza kazi za karatasi, kutunza kumbukumbu vizuri na kutoa ripoti kwa haraka.</p>
             <div class="hero-buttons">
                 <a href="#projects" class="btn-primary">ANGALIA KAZI ZANGU</a>
                 <a href="#contact" class="btn-secondary">Wasiliana Nami</a>
@@ -40,7 +41,7 @@
 
         <div class="hero-image">
             <!-- Badilisha 'picha.jpg' na jina la picha yako halisi -->
-            <img src="MY.png" alt="MY PICTURE">
+            <img src="MY.png" alt="Picha ya ROBEMA MFUMO">
         </div>
     </section>
     <!-- 3. ABOUT ME SECTION -->
@@ -48,22 +49,38 @@
         <h2 class="section-title">Kuhusu Mimi</h2>
         
         <div class="about-content">
-            <p>
-                Mimi ni <strong>ROBEMA MFUMO</strong>, nina shauku kubwa ya teknolojia na ubunifu wa tovuti. 
-                Ninajifunza na kujenga mifumo rahisi na yenye ufanisi kwa kutumia HTML, CSS, na JavaScript. 
-                Lengo langu ni kusaidia watu binafsi, shule, na biashara kuwa na muonekano mzuri mtandaoni.
-            </p>
-            <p>
-                Zaidi ya utengenezaji wa tovuti, pia nina uzoefu wa kutumia zana za kiofisi kama 
-                Microsoft Word na Excel katika kurahisisha kazi za kiutawala na uandaaji wa nyaraka.
-            </p>
+            <p>Mimi ni <strong>ROBEMA MFUMO</strong>. Kazi yangu kubwa ni kutengeneza na kuuza mifumo ya kompyuta na simu kwa ajili ya shule, maduka na biashara.</p>
+            <p>Shule nyingi na biashara bado zinatumia daftari na mafaili, hali inayochelewesha kazi, kusababisha makosa ya hesabu na kupoteza kumbukumbu. Mifumo yangu inaweka taarifa mahali pamoja ili zipatikane kwa urahisi na kusaidia kufanya maamuzi.</p>
+            <p>Kila mteja ana mahitaji yake, kwa hiyo naanza kwa kusikiliza namna unavyofanya kazi, kisha natengeneza mfumo unaoendana nayo.</p>
             
             <!-- Kitufe cha kupakua CV (kama unayo, badilisha 'cv.pdf' na jina la faili lako) -->
-            <a href="cv.pdf" class="btn-primary" download>Pakua CV Yangu</a>
+            <!-- Weka faili cv.pdf, kisha ondoa alama za maoni: <a href="cv.pdf" class="btn-primary" download>Pakua CV Yangu</a> -->
+        </div>
+    </section>
+    <!-- HUDUMA -->
+    <section id="services" class="skills">
+        <h2 class="section-title">Mifumo Ninayotengeneza na Kuuza</h2>
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>Mifumo ya Shule</h3>
+                <p>Usajili wa wanafunzi, mahudhurio, alama na madaraja, ripoti za matokeo, ratiba, ada na mawasiliano. Kila mtumiaji (mwalimu, mkuu wa shule, mhasibu, mzazi) anaona kinachomhusu.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Mifumo ya Duka</h3>
+                <p>Kurekodi mauzo na manunuzi, kufuatilia bidhaa zilizopo, tahadhari ya bidhaa zinazokwisha, matumizi na faida ya siku au mwezi.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Mifumo ya Biashara</h3>
+                <p>Kumbukumbu za wateja, madeni, malipo, wafanyakazi na ripoti za uongozi, kulingana na aina ya biashara yako.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Jinsi Tunavyofanya Kazi</h3>
+                <p>Tunajadili mahitaji, naandaa mfumo wa majaribio, unatoa maoni, kisha nakabidhi mfumo pamoja na mafunzo ya matumizi.</p>
+            </div>
         </div>
     </section>
     <!-- 4. SKILLS SECTION -->
-    <section id="skills" class="skills">
+    <section id="skills" class="skills alt">
         <h2 class="section-title">Ujuzi Wangu</h2>
         
         <div class="skills-container">
@@ -83,6 +100,16 @@
             </div>
 
             <div class="skill-card">
+                <h3>AppSheet</h3>
+                <p>Kutengeneza programu za simu na kompyuta zinazotumia data za biashara au shule.</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Microsoft 365</h3>
+                <p>Fomula za kisasa, VBA na uotomatishaji wa kazi za ofisi.</p>
+            </div>
+
+            <div class="skill-card">
                 <h3>MS Word & Excel</h3>
                 <p>Uandaaji wa nyaraka rasmi, majedwali, na kurahisisha kazi za kiutawala.</p>
             </div>
@@ -95,39 +122,36 @@
         <div class="projects-container">
             <!-- Project ya 1 -->
             <div class="project-card">
-                <img src="TOVUTI.jpeg" alt="Picha ya Project 1">
+                <img loading="lazy" src="TOVUTI.jpeg" alt="Picha ya Project 1">
                 <div class="project-info">
                     <h3>Tovuti ya Portfolio</h3>
                     <p>Tovuti binafsi ya kuonyesha ujuzi na kazi zangu kwa kutumia HTML na CSS.</p>
                     <div class="project-links">
-                        <a href="#" class="btn-primary">Angalia Kazi</a>
-                        <a href="#" class="btn-secondary">Kodi (GitHub)</a>
+                        <a href="TOVUTI.jpeg" class="btn-secondary" target="_blank" rel="noopener">Angalia Picha</a>
                     </div>
                 </div>
             </div>
 
             <!-- Project ya 2 -->
             <div class="project-card">
-                <img src="SHULE 2.jpeg" alt="Picha ya Project 2">
+                <img loading="lazy" src="SHULE 2.jpeg" alt="Picha ya Project 2">
                 <div class="project-info">
                     <h3>Tovuti ya Shule</h3>
                     <p>Ukurasa wa kutoa taarifa za shule, ratiba, na mawasiliano kwa wazazi.</p>
                     <div class="project-links">
-                        <a href="#" class="btn-primary">Angalia Kazi</a>
-                        <a href="#" class="btn-secondary">Kodi (GitHub)</a>
+                        <a href="SHULE%202.jpeg" class="btn-secondary" target="_blank" rel="noopener">Angalia Picha</a>
                     </div>
                 </div>
             </div>
 
             <!-- Project ya 3 -->
             <div class="project-card">
-                <img src="NYARAKA.jpeg" alt="Picha ya Project 3">
+                <img loading="lazy" src="NYARAKA.jpeg" alt="Picha ya Project 3">
                 <div class="project-info">
                     <h3>Mfumo wa Nyaraka (Word & Excel)</h3>
                     <p>Kiolezo cha kuandaa barua za kiutawala kwa haraka kwa kutumia Mail Merge.</p>
                     <div class="project-links">
-                        <a href="#" class="btn-primary">Angalia Kazi</a>
-                        <a href="#" class="btn-secondary">Maelezo</a>
+                        <a href="NYARAKA.jpeg" class="btn-secondary" target="_blank" rel="noopener">Angalia Picha</a>
                     </div>
                 </div>
             </div>
@@ -138,7 +162,7 @@
         <h2 class="section-title">Wasiliana Nami</h2>
         
         <div class="contact-container">
-            <p>Una swali, mradi, au ungependa tufanye kazi pamoja? Nitumie ujumbe hapa chini.</p>
+            <p>Unahitaji mfumo wa shule, duka au biashara? Niandikie aina ya kazi yako na changamoto unazopata.</p>
             
             <form action="https://formsubmit.co/gmkolokoti2016@gmail.com" method="POST" class="contact-form">
                 <input type="hidden" name="_subject" value="Ujumbe mpya kutoka ROBEMA Portfolio">
@@ -158,8 +182,5 @@
         </div>
     </footer>
     <script src="script.js"></script>
-</body>
-</html>
-
 </body>
 </html>

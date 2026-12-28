@@ -1,0 +1,373 @@
+/* Kuondoa nafasi za ziada za kivinjari */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Muonekano wa Header */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo kushoto, links kulia */
+    align-items: center;
+    background-color: #222222;
+    padding: 15px 40px;
+}
+
+/* Logo */
+.logo a {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Links za Menu */
+.nav-links {
+    display: flex;
+    gap: 25px; /* Nafasi kati ya link moja na nyingine */
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Inavyobadilika ukipitisha mouse (hover) */
+.nav-links a:hover {
+    color: #e30e5c;
+}
+/* Muonekano wa Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 40px;
+    background-color: #f4f4f4;
+    min-height: 80vh; /* Inachukua asilimia 80 ya urefu wa skrini */
+    gap: 40px;
+}
+
+/* Upande wa maandishi */
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: 30px;
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #0066cc; /* Rangi ya kutofautisha jina lako */
+}
+
+.hero-text h2 {
+    font-size: 24px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #444444;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* Vitufe (Buttons) */
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-primary, .btn-secondary {
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #0066cc;
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: #004c99;
+}
+
+.btn-secondary {
+    border: 2px solid #0066cc;
+    color: #0066cc;
+}
+
+.btn-secondary:hover {
+    background-color: #0066cc;
+    color: #ffffff;
+}
+
+/* Upande wa picha */
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover; /* Inazuia picha isivutwe vibaya */
+    border-radius: 50%; /* Inafanya picha iwe duara */
+    border: 4px solid #0066cc;
+}
+/* Kichwa cha kila section (tutakitumia na kwenye sections zinazofuata) */
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    color: #222222;
+    margin-bottom: 30px;
+}
+
+/* Muonekano wa About Section */
+.about {
+    padding: 80px 40px;
+    background-color: #ffffff;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto; /* Inaiweka katikati ya skrini */
+    text-align: center;
+}
+
+.about-content p {
+    font-size: 16px;
+    color: #444444;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.about-content .btn-primary {
+    display: inline-block;
+    margin-top: 10px;
+}
+/* Muonekano wa Skills Section */
+.skills {
+    padding: 80px 40px;
+    background-color: #f4f4f4;
+}
+
+.skills-container {
+    display: flex;
+    flex-wrap: wrap; /* Inaruhusu kadi zishuke chini zikikosa nafasi */
+    justify-content: center;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Muonekano wa kila kadi ya ujuzi */
+.skill-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    width: 220px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.skill-card h3 {
+    color: #0066cc;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.skill-card p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+}
+/* Muonekano wa Projects Section */
+.projects {
+    padding: 80px 40px;
+    background-color: #ffffff;
+}
+
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Muonekano wa kila kadi ya project */
+.project-card {
+    background-color: #f9f9f9;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    width: 320px;
+    overflow: hidden; /* Inahakikisha picha haichomozi nje ya kona za duara */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+.project-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color: #222222;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #555555;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+/* Vitufe ndani ya kadi */
+.project-links {
+    display: flex;
+    gap: 10px;
+}
+
+.project-links .btn-primary,
+.project-links .btn-secondary {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+/* Muonekano wa Contact Section */
+.contact {
+    padding: 80px 40px;
+    background-color: #f4f4f4;
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-container p {
+    color: #555555;
+    margin-bottom: 25px;
+    font-size: 16px;
+}
+
+/* Mpangilio wa fomu */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px 15px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.contact-form button {
+    border: none;
+    cursor: pointer; /* Inabadilisha mouse kuwa mkono */
+}
+/* Muonekano wa Footer */
+.footer {
+    background-color: #222222;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 40px;
+}
+
+.footer p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #4da6ff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+/* Kufanya ukurasa ushuke kwa ulaini ukibofya link (Smooth Scrolling) */
+html {
+    scroll-behavior: smooth;
+}
+/* Muonekano wa Header */
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Logo kushoto, links kulia */
+    align-items: center;
+    background-color: #1b46f3;
+    padding: 15px 40px;
+}
+/* Muonekano kwa ajili ya simu na skrini ndogo */
+@media (max-width: 768px) {
+
+    /* 1. Header / Navbar */
+    .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* 2. Hero Section */
+    .hero {
+        flex-direction: column-reverse; /* Picha iwe juu, maandishi chini */
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h2 {
+        font-size: 20px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    /* 3. Sections nyingine */
+    .about, .skills, .projects, .contact {
+        padding: 50px 20px;
+    }
+
+    /* 4. Kadi za Skills na Projects zichukue upana wote kwenye simu */
+    .skill-card, .project-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}

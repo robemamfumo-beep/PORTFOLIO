@@ -8,22 +8,9 @@ if (contactForm) {
         const originalText = submitButton.textContent;
         submitButton.disabled = true;
         submitButton.textContent = 'Inatuma...';
-
-        try {
-            const response = await fetch(contactForm.action, {
-                method: 'POST',
-                body: new FormData(contactForm),
-                headers: { Accept: 'application/json' }
-            });
-            if (!response.ok) throw new Error('FormSubmit haikukubali ujumbe.');
-            alert('Asante! Ujumbe wako umetumwa kikamilifu.');
-            contactForm.reset();
-        } catch (error) {
-            alert('Samahani, ujumbe haukutumwa. Tafadhali jaribu tena au wasiliana nasi kwa email.');
-        } finally {
-            submitButton.disabled = false;
-            submitButton.textContent = originalText;
-        }
+        // Tuma POST ya kawaida kwa FormSubmit. JavaScript fetch huweza kupata 405/CORS.
+        // Usionyeshe mafanikio hapa; FormSubmit itashughulikia POST na redirect.
+        contactForm.submit();
     });
 }
 
